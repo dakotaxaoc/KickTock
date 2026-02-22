@@ -1,0 +1,1 @@
+package com.roxy.kicktock.data.modeldata class RegisterRequest(    val email: String,    val username: String,    val password: String)data class LoginRequest(    val identifier: String,    val password: String)data class AuthResponse(    val access_token: String)

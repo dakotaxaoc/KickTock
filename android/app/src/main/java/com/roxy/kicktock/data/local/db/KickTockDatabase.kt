@@ -1,0 +1,1 @@
+package com.roxy.kicktock.data.local.dbimport androidx.room.Databaseimport androidx.room.RoomDatabase@Database(    entities = [VideoEntity::class, UserEntity::class],    version = 2,    exportSchema = false)abstract class KickTockDatabase : RoomDatabase() {    abstract fun videoDao(): VideoDao    abstract fun userDao(): UserDao}
